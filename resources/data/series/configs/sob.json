@@ -1,0 +1,70 @@
+{
+  "code": "sob",
+  "name": "sob",
+  "has_grouping": true,
+  "content_groups": [
+    {
+      "type": "season",
+      "number": 1,
+      "name": "Season 1",
+      "base_url": "http://172.16.50.12/DHAKA-FLIX-12/TV-WEB-Series/TV%20Series%20%E2%99%A6%20%20S%20%20%E2%80%94%20%20Z/Shadow%20and%20Bone%20(TV%20Series%202021%E2%80%932023)%201080p%20[Dual%20Audio]/Season%201/",
+      "file_extensions": [
+        "mkv"
+      ],
+      "episodes": [
+        {
+          "number": 1,
+          "path": "Shadow%20%26%20Bone%20S01E01%20%201080p%20NF%20WEBRip%20x265%20HEVC%20MSubs%20%5BDual%20Audio%5D%5BHindi%205.1%2BEnglish%205.1%5D%20-OlaM.mkv",
+          "url": "http://172.16.50.12/DHAKA-FLIX-12/TV-WEB-Series/TV%20Series%20%E2%99%A6%20%20S%20%20%E2%80%94%20%20Z/Shadow%20and%20Bone%20%28TV%20Series%202021%E2%80%932023%29%201080p%20%5BDual%20Audio%5D/Season%201/Shadow%20%26%20Bone%20S01E01%20%201080p%20NF%20WEBRip%20x265%20HEVC%20MSubs%20%5BDual%20Audio%5D%5BHindi%205.1%2BEnglish%205.1%5D%20-OlaM.mkv"
+        },
+        {
+          "number": 2,
+          "path": "Shadow%20%26%20Bone%20S01E02%20%201080p%20NF%20WEBRip%20x265%20HEVC%20MSubs%20%5BDual%20Audio%5D%5BHindi%205.1%2BEnglish%205.1%5D%20-OlaM.mkv",
+          "url": "http://172.16.50.12/DHAKA-FLIX-12/TV-WEB-Series/TV%20Series%20%E2%99%A6%20%20S%20%20%E2%80%94%20%20Z/Shadow%20and%20Bone%20%28TV%20Series%202021%E2%80%932023%29%201080p%20%5BDual%20Audio%5D/Season%201/Shadow%20%26%20Bone%20S01E02%20%201080p%20NF%20WEBRip%20x265%20HEVC%20MSubs%20%5BDual%20Audio%5D%5BHindi%205.1%2BEnglish%205.1%5D%20-OlaM.mkv"
+        },
+        {
+          "number": 3,
+          "path": "Shadow%20%26%20Bone%20S01E03%20%201080p%20NF%20WEBRip%20x265%20HEVC%20MSubs%20%5BDual%20Audio%5D%5BHindi%205.1%2BEnglish%205.1%5D%20-OlaM.mkv",
+          "url": "http://172.16.50.12/DHAKA-FLIX-12/TV-WEB-Series/TV%20Series%20%E2%99%A6%20%20S%20%20%E2%80%94%20%20Z/Shadow%20and%20Bone%20%28TV%20Series%202021%E2%80%932023%29%201080p%20%5BDual%20Audio%5D/Season%201/Shadow%20%26%20Bone%20S01E03%20%201080p%20NF%20WEBRip%20x265%20HEVC%20MSubs%20%5BDual%20Audio%5D%5BHindi%205.1%2BEnglish%205.1%5D%20-OlaM.mkv"
+        },
+        {
+          "number": 4,
+          "path": "Shadow%20%26%20Bone%20S01E04%20%201080p%20NF%20WEBRip%20x265%20HEVC%20MSubs%20%5BDual%20Audio%5D%5BHindi%205.1%2BEnglish%205.1%5D%20-OlaM.mkv",
+          "url": "http://172.16.50.12/DHAKA-FLIX-12/TV-WEB-Series/TV%20Series%20%E2%99%A6%20%20S%20%20%E2%80%94%20%20Z/Shadow%20and%20Bone%20%28TV%20Series%202021%E2%80%932023%29%201080p%20%5BDual%20Audio%5D/Season%201/Shadow%20%26%20Bone%20S01E04%20%201080p%20NF%20WEBRip%20x265%20HEVC%20MSubs%20%5BDual%20Audio%5D%5BHindi%205.1%2BEnglish%205.1%5D%20-OlaM.mkv"
+        },
+        {
+          "number": 5,
+          "path": "Shadow%20%26%20Bone%20S01E05%20%201080p%20NF%20WEBRip%20x265%20HEVC%20MSubs%20%5BDual%20Audio%5D%5BHindi%205.1%2BEnglish%205.1%5D%20-OlaM.mkv",
+          "url": "http://172.16.50.12/DHAKA-FLIX-12/TV-WEB-Series/TV%20Series%20%E2%99%A6%20%20S%20%20%E2%80%94%20%20Z/Shadow%20and%20Bone%20%28TV%20Series%202021%E2%80%932023%29%201080p%20%5BDual%20Audio%5D/Season%201/Shadow%20%26%20Bone%20S01E05%20%201080p%20NF%20WEBRip%20x265%20HEVC%20MSubs%20%5BDual%20Audio%5D%5BHindi%205.1%2BEnglish%205.1%5D%20-OlaM.mkv"
+        },
+        {
+          "number": 6,
+          "path": "Shadow%20%26%20Bone%20S01E06%20%201080p%20NF%20WEBRip%20x265%20HEVC%20MSubs%20%5BDual%20Audio%5D%5BHindi%205.1%2BEnglish%205.1%5D%20-OlaM.mkv",
+          "url": "http://172.16.50.12/DHAKA-FLIX-12/TV-WEB-Series/TV%20Series%20%E2%99%A6%20%20S%20%20%E2%80%94%20%20Z/Shadow%20and%20Bone%20%28TV%20Series%202021%E2%80%932023%29%201080p%20%5BDual%20Audio%5D/Season%201/Shadow%20%26%20Bone%20S01E06%20%201080p%20NF%20WEBRip%20x265%20HEVC%20MSubs%20%5BDual%20Audio%5D%5BHindi%205.1%2BEnglish%205.1%5D%20-OlaM.mkv"
+        },
+        {
+          "number": 7,
+          "path": "Shadow%20%26%20Bone%20S01E07%20%201080p%20NF%20WEBRip%20x265%20HEVC%20MSubs%20%5BDual%20Audio%5D%5BHindi%205.1%2BEnglish%205.1%5D%20-OlaM.mkv",
+          "url": "http://172.16.50.12/DHAKA-FLIX-12/TV-WEB-Series/TV%20Series%20%E2%99%A6%20%20S%20%20%E2%80%94%20%20Z/Shadow%20and%20Bone%20%28TV%20Series%202021%E2%80%932023%29%201080p%20%5BDual%20Audio%5D/Season%201/Shadow%20%26%20Bone%20S01E07%20%201080p%20NF%20WEBRip%20x265%20HEVC%20MSubs%20%5BDual%20Audio%5D%5BHindi%205.1%2BEnglish%205.1%5D%20-OlaM.mkv"
+        },
+        {
+          "number": 8,
+          "path": "Shadow%20%26%20Bone%20S01E08%20%201080p%20NF%20WEBRip%20x265%20HEVC%20MSubs%20%5BDual%20Audio%5D%5BHindi%205.1%2BEnglish%205.1%5D%20-OlaM.mkv",
+          "url": "http://172.16.50.12/DHAKA-FLIX-12/TV-WEB-Series/TV%20Series%20%E2%99%A6%20%20S%20%20%E2%80%94%20%20Z/Shadow%20and%20Bone%20%28TV%20Series%202021%E2%80%932023%29%201080p%20%5BDual%20Audio%5D/Season%201/Shadow%20%26%20Bone%20S01E08%20%201080p%20NF%20WEBRip%20x265%20HEVC%20MSubs%20%5BDual%20Audio%5D%5BHindi%205.1%2BEnglish%205.1%5D%20-OlaM.mkv"
+        }
+      ],
+      "media_settings": {
+        "default_audio": "English",
+        "default_subtitles": "English",
+        "audio_forbidden_words": [],
+        "subtitle_forbidden_words": []
+      },
+      "episode_identifiers": {
+        "enabled": false,
+        "patterns": [],
+        "user_patterns": [],
+        "detection_mode": "scraping_order"
+      }
+    }
+  ]
+}
